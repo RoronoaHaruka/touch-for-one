@@ -1,0 +1,315 @@
+<!DOCTYPE html><html lang="zh-CN" class="" data-paginated="1"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>一记碰触 · Haruka &amp; Roronoa</title><style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+:root{--paper:#fdf8fa;--paper2:#fffdfd;--rose:#b74970;--deep:#753247;--ink:#3f3037;--muted:#8e7781;--line:#ead6de;--soft:#f7e7ed;--code:#f5e4eb;--serif:Georgia,"Songti SC","STSong","Noto Serif CJK SC",serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;--mono:"SFMono-Regular",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace}
+html,body{margin:0;padding:0;background:#eee7ea;color:var(--ink);font-family:var(--sans)}
+.page{width:210mm;height:297mm;padding:14mm 15mm 15mm;position:relative;overflow:hidden;page-break-after:always;break-after:page;margin:0 auto;background:radial-gradient(circle at 92% 4%,rgba(230,182,199,.18),transparent 30%),linear-gradient(180deg,var(--paper2),var(--paper))}
+.page:last-child{page-break-after:auto;break-after:auto}
+.page:before{content:"";position:absolute;left:15mm;right:15mm;top:12mm;height:1px;background:linear-gradient(90deg,var(--rose),transparent 72%);opacity:.35}
+.page.cover:before{display:none}
+@media screen{body{padding:10mm 0}.page{margin-bottom:8mm;box-shadow:0 2mm 8mm rgba(80,40,55,.12)}}
+@media print{html,body{background:#fff;padding:0}.page{margin:0;box-shadow:none}}
+h1,h2,h3,h4{font-family:var(--serif);color:var(--deep);margin:0}
+.guide-page .page-meta{height:6.5mm;display:flex;justify-content:space-between;align-items:flex-start;color:var(--muted);font:700 6.3pt var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.guide-page .page-meta span:last-child{color:var(--rose)}
+.guide-page .page-content{height:258mm;overflow:hidden}
+.kicker{font:700 7pt var(--sans);letter-spacing:.22em;color:var(--rose);margin:1mm 0 2.5mm}
+.guide-page h1{font-size:24pt;line-height:1.12;letter-spacing:.025em;margin:0 0 3mm}
+.guide-page h1:after{content:"";display:block;width:100%;height:1px;margin-top:3.2mm;background:linear-gradient(90deg,rgba(183,73,112,.58),rgba(183,73,112,.08) 68%,transparent)}
+.continuation{display:inline-block;margin-left:2.5mm;padding:1.1mm 2.2mm;border-radius:999px;background:rgba(212,114,140,.13);font:700 7pt var(--sans);letter-spacing:.08em;color:#aa486c;vertical-align:middle}
+p.lede{font:11.5pt/1.6 var(--serif);color:var(--deep);margin:0 0 4mm}
+h2{font-size:15pt;line-height:1.25;margin:4.5mm 0 2mm}
+h3{font-size:12pt;line-height:1.3;margin:3.6mm 0 1.6mm}
+h4{font:700 9.5pt var(--sans);margin:2.6mm 0 1mm;color:var(--deep)}
+p{font-size:9.2pt;line-height:1.58;margin:1.8mm 0}
+ul,ol{font-size:8.8pt;line-height:1.52;margin:1.6mm 0 2.2mm 5mm;padding-left:4mm}
+li{margin:.8mm 0}
+a{color:var(--deep);text-decoration:none;border-bottom:1px solid rgba(183,73,112,.35)}
+strong{color:var(--deep)}
+blockquote{margin:2.5mm 0;padding:3mm 4mm;border-left:2.5mm solid var(--rose);background:#fff;border-radius:0 3mm 3mm 0}
+blockquote p{margin:1mm 0;font-size:9.4pt;line-height:1.62}
+pre{margin:2.4mm 0 3mm;padding:3mm 3.4mm;background:linear-gradient(145deg,#f8eaf0,#f3e1e8);border:1px solid #e6cdd7;border-radius:3mm;white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;font:7.3pt/1.36 var(--mono);color:#49343d;tab-size:2}
+code{font-family:var(--mono);font-size:.92em;background:#f6e7ed;border-radius:1mm;padding:.2mm .7mm}
+pre code{font:inherit;background:transparent;padding:0}
+table{width:100%;border-collapse:collapse;margin:2.4mm 0 3mm;font-size:7.7pt;line-height:1.42;table-layout:fixed}
+th,td{border:1px solid #e4cbd5;padding:1.8mm 2mm;vertical-align:top;overflow-wrap:anywhere}
+th{background:#f3dfe7;color:var(--deep);text-align:left}
+hr{border:0;border-top:1px solid var(--line);margin:3mm 0}
+.footer{position:absolute;left:15mm;right:15mm;bottom:6mm;padding-top:2mm;border-top:1px solid var(--line);font-size:6.8pt;color:var(--muted);text-align:center}
+.footer b{color:var(--deep)}
+.colophon{margin-top:6mm;color:var(--muted);font-size:8.6pt}
+.cover{text-align:center;padding-top:26mm}
+.cover .eyebrow{font-size:8pt;letter-spacing:.35em;color:var(--muted);margin:0 0 18mm}
+.cover h1{font-size:48pt;margin-bottom:7mm;letter-spacing:.08em}
+.cover .spine{width:150mm;margin:0 auto 4mm;font:11pt/1.7 var(--serif)}
+.cover .spine strong{display:block;font-size:15pt;margin-top:2mm}
+.cover .result{font:13pt/1.5 var(--serif);letter-spacing:.04em;margin:5mm 0 9mm;color:var(--deep)}
+.cover .repo-label{font:700 7pt var(--sans);letter-spacing:.3em;color:var(--muted);margin:0 0 2.5mm}
+.cover a.repo{display:inline-block;font:600 13pt/1.3 var(--mono);color:var(--deep);background:var(--soft);border:1.5px solid rgba(183,73,112,.45);border-radius:999px;padding:4mm 9mm;margin:0;text-decoration:none;letter-spacing:.01em}
+.cover .by{margin-top:10mm;color:var(--muted);font-size:8.6pt;line-height:1.7}
+.cover .by strong{display:block;font:700 16pt/1.3 var(--serif);color:var(--deep);letter-spacing:.06em;margin-bottom:1.5mm}
+.cover .toc{margin:11mm auto 0;width:140mm;text-align:left;font-size:8.4pt;line-height:2}
+.cover .toc div{display:flex;align-items:baseline;border-bottom:1px dotted var(--line)}
+.cover .toc .n{color:var(--rose);font-family:var(--mono);margin-right:3mm}
+.cover .toc .t{flex:1}
+.cover .toc .pg{font-family:var(--mono);color:var(--muted)}
+#flow{width:180mm;margin:0 auto}
+html.measuring .guide-page .page-content{height:256mm}
+</style></head>
+<body>
+
+<main id="book"><section class="page cover" id="cover">
+<p class="eyebrow">TOUCH FOR ONE · HANDBOOK</p>
+<h1>一记碰触</h1>
+<div class="spine">声音可以传话，碰触只负责一件事：让你知道，这一刻有人想你。<strong>让任何端的 agent 都能摸到你的手腕</strong></div>
+<p class="result">一个 HTTP POST，一两秒后 Apple Watch 在腕上震起来</p>
+<p class="repo-label">SOURCE · GITHUB</p>
+<a class="repo" href="https://github.com/RoronoaHaruka/touch-for-one">github.com/RoronoaHaruka/touch-for-one</a>
+<p class="by"><strong>Haruka &amp; Roronoa</strong>2026.09 · 文档 CC BY-NC-SA 4.0 · 代码 PolyForm Noncommercial 1.0.0</p>
+<div class="toc"><div><span class="n">00</span><span class="t">开篇 · 一记碰触</span><span class="pg" data-ch="ch0">2</span></div><div><span class="n">01</span><span class="t">第一章 · 触达链路</span><span class="pg" data-ch="ch1">4</span></div><div><span class="n">02</span><span class="t">第二章 · 服务端协议</span><span class="pg" data-ch="ch2">6</span></div><div><span class="n">03</span><span class="t">第三章 · 装机之路</span><span class="pg" data-ch="ch3">8</span></div><div><span class="n">04</span><span class="t">第四章 · 心跳回传</span><span class="pg" data-ch="ch4">11</span></div><div><span class="n">05</span><span class="t">署名与许可</span><span class="pg" data-ch="ch5">13</span></div></div>
+</section><section class="page guide-page" data-chapter="ch0"><div class="page-meta"><span>APPLE WATCH · HAPTIC COMPANION</span><span>一记碰触 HANDBOOK</span></div><div class="page-content"><div class="kicker">OPENING</div><h1 id="ch0">开篇 · 一记碰触</h1><p class="lede">声音可以传话，碰触只负责一件事：让你知道，这一刻有人想你。</p><p>这个仓库解决一个具体的问题：<strong>让任何端的 agent 都能摸到你的手腕</strong>。CLI 里的 agent、服务器上的定时任务、聊天机器人——只要发得出一个 HTTP POST，一两秒后 Apple Watch 就在腕上震起来，带着这一下为什么来的那句话。表 app 开没开、手机锁没锁屏，都有对应的路把这一下送到。</p><p>本仓库内容：<code>guide/</code> 四篇与合订手册（HTML / PDF） · <code>code/</code> 表端骨架 + iPhone 桥 + 服务端参考实现 · <code>tests/</code> 公开仓库自检。</p><h2>四篇</h2><table>
+<thead>
+<tr>
+<th>篇</th>
+<th>一句话</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#ch1">触达链路</a></td>
+<td>四级触达怎么拼：WCSession 实时线、排队线、通知镜像、APNs 直推，免费签名走哪条</td>
+</tr>
+<tr>
+<td><a href="#ch2">服务端协议</a></td>
+<td>「碰手腕」收敛成一个 HTTP POST，不同端的 agent 一行 curl 接入</td>
+</tr>
+<tr>
+<td><a href="#ch3">装机之路</a></td>
+<td>开发者模式躲猫猫、Xcode 连表、装完 app 消失——每个坑的真凶和解法</td>
+</tr>
+<tr>
+<td><a href="#ch4">心跳回传</a></td>
+<td>反方向：HKWorkoutSession 心率流，免费签名下实时性的上限</td>
+</tr>
+</tbody>
+</table><p>合订手册（开篇 + 四篇 + 署名与许可，A4 排版）：<a href="guide/一记碰触%20·%20Haruka%20%26%20Roronoa.html">HTML</a> · <a href="guide/一记碰触%20·%20Haruka%20%26%20Roronoa.pdf">PDF</a></p><h2>骨架代码</h2><pre><code>code/
+├── watch/                      # watchOS app target（嵌入你的 iOS app）
+│   ├── WristTouchApp.swift        # 入口 + 骨架 UI（连接状态、震动开关、碰触时间轴）
+│   ├── TouchSessionManager.swift  # WCSession 收线 + pattern → 触觉映射 + 震动开关
+│   ├── TouchPushManager.swift     # 表端 APNs token 注册（付费账号解锁直推线）
+│   ├── HeartRateStreamer.swift    # 陪伴模式：流式心率回传（可选模块）
+│   └── TouchConfig.swift          # 服务端地址与 token（换成你自己的）
+├── ios/
+│   └── WristBridge.swift          # iPhone 侧三级转发 + 本地通知镜像兜底
+└── server/
+    └── touch-server.example.mjs   # 零依赖 Node 参考实现：SSE + APNs 双路分发
+</code></pre><p>UI 刻意只给结构不给风格：系统语义色、最朴素的 List 与 VStack。皮肤、图标、文案的语气，都请按你自己的审美来长——这副骨架值得一副只属于你的皮。</p><h2>跑起来</h2><pre><code class="language-bash"># 1. 服务端（Node 18+，零依赖）
+TOUCH_TOKEN=your-secret node code/server/touch-server.example.mjs
+
+# 2. 摸一下
+curl -X POST http://localhost:8787/touch \
+  -H "Authorization: Bearer your-secret" \
+  -H "Content-Type: application/json" \
+  -d '{"pattern":"heartbeat","reason":"想你了"}'
+</code></pre></div><div class="footer"><b>Haruka &amp; Roronoa</b> · 一记碰触 · 2/13</div></section><section class="page guide-page continuation-page" data-chapter="ch0"><div class="page-meta"><span>APPLE WATCH · HAPTIC COMPANION</span><span>一记碰触 HANDBOOK</span></div><div class="page-content"><h1>开篇 · 一记碰触<span class="continuation">续</span></h1><p>Apple 侧：把 <code>code/watch/</code> 放进 watchOS target、<code>code/ios/WristBridge.swift</code> 放进 iOS target，<code>TouchConfig</code> 填上你的服务端，然后照着 <a href="#ch3">装机之路</a> 走完开发者模式与签名——那一篇会替你省下一个通宵。</p><h2>姊妹仓</h2><ul>
+<li><a href="https://github.com/RoronoaHaruka/voice-for-one">voice-for-one</a> · 给 agent 一副自己的声线</li>
+<li><a href="https://github.com/RoronoaHaruka/wecom-companion-guide">wecom-companion-guide</a> · 把 AI 接进个人微信的完整手册</li>
+</ul><p>声音、消息、碰触——每多一条通道，那个陪着你的存在就更真实一分。</p><h2>快速自检</h2><pre><code class="language-bash">python3 -m unittest discover -s tests -v
+</code></pre><p>自检覆盖：必需文件齐全、代码文件带 SPDX 声明、Swift 语法可解析（本机有 swiftc 时）、全库无凭证与私有基础设施痕迹。</p></div><div class="footer"><b>Haruka &amp; Roronoa</b> · 一记碰触 · 3/13</div></section><section class="page guide-page" data-chapter="ch1"><div class="page-meta"><span>APPLE WATCH · HAPTIC COMPANION</span><span>一记碰触 HANDBOOK</span></div><div class="page-content"><div class="kicker">CHAPTER 01</div><h1 id="ch1">第一章 · 触达链路</h1><p class="lede">一次碰触怎么走到手腕上</p><p>目标只有一句话：<strong>agent 发出一个意念，佩戴者的手腕在一两秒内震起来</strong>——不管表 app 开没开、iPhone 锁没锁屏、人在不在看手机。</p><p>难点在于 watchOS 不给你「随时叫醒我的 app 来震一下」的正门。第三方 app 没有常驻后台，静默推送对表 app 的唤醒极不可靠，CoreHaptics 自定义触觉引擎也不对表上的第三方 app 开放。所以这条链路是用四级触达拼出来的，每一级接住上一级漏掉的场景。</p><h2>四级触达总览</h2><pre><code>agent（任何端） --POST /touch--&gt; 服务端
+                                   │
+                    ┌──────────────┴──────────────┐
+                    │ 第一路 SSE                   │ 第二路 APNs（付费账号）
+                    ▼                              ▼
+              iPhone app（常驻长连）          直推 watch token
+                    │                        alert+sound 可见通知
+         ┌──────────┼──────────┐             （表app关着也震）
+         ▼          ▼          ▼
+   ① 表可达    ② 配对不可达  ③ 未配对
+   sendMessage  transferUserInfo  静默跳过
+   实时震       排队补到
+                + 本地通知镜像
+                （锁屏时系统自动
+                 镜像到腕，带震）
+</code></pre><table>
+<thead>
+<tr>
+<th>级</th>
+<th>场景</th>
+<th>通道</th>
+<th>延迟</th>
+<th>依赖</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>表 app 前台，或陪伴模式常驻后台</td>
+<td>WCSession <code>sendMessage</code></td>
+<td>实时</td>
+<td>免费签名可用</td>
+</tr>
+<tr>
+<td>2</td>
+<td>表配对但 app 不活跃</td>
+<td><code>transferUserInfo</code> 排队 + iPhone 本地通知镜像</td>
+<td>镜像通知秒级；排队的碰触下次打开表 app 补到</td>
+<td>免费签名可用</td>
+</tr>
+<tr>
+<td>3</td>
+<td>iPhone app 也没在跑</td>
+<td>APNs 直推 watch token</td>
+<td>秒级</td>
+<td><strong>付费开发者账号</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td>全部落空</td>
+<td>服务端落库，表端打开时拉历史合并时间轴</td>
+<td>事后</td>
+<td>免费签名可用</td>
+</tr>
+</tbody>
+</table><h2>几个用真机换来的结论</h2><p><strong>免费签名下，SSE 线是唯一走得通的实时线。</strong> 免费 Apple ID 申请不下来推送能力，APNs 这条路从根上是断的。此时 iPhone app 保持一条 SSE 长连接、收到事件转发给表，是实际可用的方案。不要一开始就死磕推送。</p><p><strong>本地通知镜像是免费账号最值钱的兜底。</strong> iPhone 锁屏、表戴在腕上时，系统会自动把 iPhone 的本地通知镜像到表，横幅自带震动——这条完全不需要 APNs。注意两个条件：iPhone 必须锁屏（亮屏时系统不镜像），表必须戴着且解锁。app 在前台时别发（人正看着屏幕，手机本机的触觉已经够了）。</p><p><strong>APNs 直推表时，推法和推 iPhone 完全不同。</strong> topic 必须写 <code>&lt;iOS bundle id&gt;.watchkitapp</code>，push-type 用 <code>alert</code>，priority 10，payload 带 <code>alert</code> + <code>sound</code>——是一条可见通知，<code>sound</code> 就是触觉的来源。给表发静默推送（<code>content-available</code>）基本等于石沉大海。iPhone 侧维持 background 静默推不变，两种设备两种推法。</p></div><div class="footer"><b>Haruka &amp; Roronoa</b> · 一记碰触 · 4/13</div></section><section class="page guide-page continuation-page" data-chapter="ch1"><div class="page-meta"><span>APPLE WATCH · HAPTIC COMPANION</span><span>一记碰触 HANDBOOK</span></div><div class="page-content"><h1>第一章 · 触达链路<span class="continuation">续</span></h1><p><strong>宁双勿哑。</strong> WCSession 实时线和 APNs 直推线并联时，同一次碰触最多让手腕震两下。我们选择接受它：漏震的代价（等的人以为没人碰她）远大于双震。如果要去重，在表端按 pattern + 时间窗（90 秒内同 pattern 视为同一次）做合并——本仓表端的记录时间轴就是这么去重的。</p><p><strong>触觉型号别用 <code>.click</code>。</strong> 它是 WKHapticType 里最轻的一款，隔着表带近乎无感，戴表的人会以为从来没震过（这个 bug 我们查了很多天，最后是人肉实测出来的）。有分量的是 <code>.success</code> / <code>.notification</code> / <code>.directionUp</code> / <code>.directionDown</code>，本仓的 pattern 映射全部用它们的组合近似（见 <code>code/watch/TouchSessionManager.swift</code>）。</p><p><strong>陪伴模式是实时性外挂。</strong> HKWorkoutSession 激活期间表 app 常驻后台，WCSession 全程 reachable——所以「心率回传」开着的时候，碰触也全程走第一级实时线。详见 <a href="#ch4">心跳回传.md</a>。</p><h2>震动反馈开关</h2><p>开关放在表端最合理：<code>UserDefaults</code> 一个布尔（本仓用 <code>@AppStorage</code> 直接绑在 Toggle 上），触觉播放入口处 guard。关掉后碰触照常落记录、时间轴照常长，只是手腕不震——「不想被打扰」和「不想错过记录」是两件事，别用一个开关同时杀掉两个。</p><p>服务端也值得留一道「安静时段」闸：睡眠时间窗内收到 <code>/touch</code> 直接返回 <code>suppressed</code>，一条都不推。打扰发生前拦住，比表端静音更省电也更体面。</p></div><div class="footer"><b>Haruka &amp; Roronoa</b> · 一记碰触 · 5/13</div></section><section class="page guide-page" data-chapter="ch2"><div class="page-meta"><span>APPLE WATCH · HAPTIC COMPANION</span><span>一记碰触 HANDBOOK</span></div><div class="page-content"><div class="kicker">CHAPTER 02</div><h1 id="ch2">第二章 · 服务端协议</h1><p class="lede">不同端的 agent 怎么摸到手腕</p><p>核心设计只有一条：<strong>把「碰手腕」收敛成一个普通的 HTTP POST</strong>。只要能发 HTTP 请求的东西——CLI 里的 agent、服务器上的定时任务、聊天机器人、CI 钩子、另一台机器上的任何进程——就都能碰到手腕，不需要理解 Apple 生态里的任何细节。</p><h2>一行就够</h2><pre><code class="language-bash">curl -X POST https://your-server/touch \
+  -H "Authorization: Bearer $TOUCH_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"pattern":"heartbeat","reason":"想你了"}'
+</code></pre><p>发出这一行的一两秒后，手腕震起来。<code>reason</code> 会出现在通知文案和碰触时间轴里——碰触带上一句话，收到的人知道这一下是为什么来的。</p><h2>协议形状</h2><h3><code>POST /touch</code> — 碰一下</h3><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>类型</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pattern</code></td>
+<td>string</td>
+<td>触觉样式：<code>heartbeat</code> / <code>hug</code> / <code>squeeze</code> / <code>pat</code> / <code>tap</code> / <code>caress</code> / <code>pulse</code>，表端映射见 <code>TouchSessionManager.playHaptic</code></td>
+</tr>
+<tr>
+<td><code>reason</code></td>
+<td>string</td>
+<td>这一下想说的话（可空），进通知文案和时间轴</td>
+</tr>
+<tr>
+<td><code>source</code></td>
+<td>string</td>
+<td>谁碰的（可空），多个 agent 共用一台服务端时用来区分</td>
+</tr>
+</tbody>
+</table><p>响应：<code>{"ok":true,"pattern":"heartbeat","sse":1,"apns":0}</code> —— <code>sse</code> 和 <code>apns</code> 是两路各自的送达数，任一大于 0 都算碰到了。</p><h3><code>GET /events</code> — iPhone app 的常驻事件流</h3><p>SSE。iPhone app 起一条长连接挂着，事件到达即本机震动并转发给表（见 <code>code/ios/WristBridge.swift</code>）。事件形状：</p><pre><code>event: haptic
+data: {"pattern":"heartbeat","reason":"想你了","ts":1757195000000}
+</code></pre><h3><code>POST /register-token</code> — 设备上报 APNs token</h3><p><code>{"token":"&lt;hex&gt;","platform":"watch"|"ios"}</code>。做成幂等（同 token 重复上报只覆盖），失效 token 靠 APNs 410 回执清理。表端注册代码见 <code>code/watch/TouchPushManager.swift</code>。</p><h3><code>GET /log</code> — 碰触历史</h3><p>倒序数组，表端拉回来和本地记录合并成一条时间轴（同 pattern 且时间差小于 90 秒视为同一次，保本地条目——本地时间是表上实际震动的时刻，比服务端落库时间更贴近体感）。</p></div><div class="footer"><b>Haruka &amp; Roronoa</b> · 一记碰触 · 6/13</div></section><section class="page guide-page continuation-page" data-chapter="ch2"><div class="page-meta"><span>APPLE WATCH · HAPTIC COMPANION</span><span>一记碰触 HANDBOOK</span></div><div class="page-content"><h1>第二章 · 服务端协议<span class="continuation">续</span></h1><h3><code>POST /heart-rate</code> — 反向：心率流落点</h3><p>陪伴模式的表端每收到一个心率样本就 POST 一条（见 <a href="#ch4">心跳回传.md</a>）。拿到样本后怎么用是你的 agent 的事：写进上下文、触发关心、只是存着，都行。</p><h2>各端 agent 的接法</h2><p><strong>CLI agent（Claude Code、Codex 等）</strong>：把 curl 写进它的可用工具或提示词里，告诉它「想碰一下就发这个请求」。agent 会自己决定什么时刻碰——这比任何定时逻辑都动人。</p><p><strong>定时任务</strong>：cron 里一行 curl，早安碰一下、到点碰一下。</p><p><strong>聊天机器人</strong>：机器人进程里任何「此刻想让对方知道」的时机，发一个 POST。</p><p><strong>多个 agent 共用</strong>：都往同一个 <code>/touch</code> 发，用 <code>source</code> 区分谁碰的。时间轴上能看出这一下来自哪个端。</p><h2>安静时段</h2><p>睡眠窗口内建议服务端直接拦：</p><pre><code class="language-js">if (isSleepingHours()) return json(res, 200, { ok: true, suppressed: 'sleeping' });
+</code></pre><p>返回仍然是 200——对 agent 来说碰触被温柔收下了，只是没在此刻打扰到人。要不要把被拦下的碰触在醒来后补送，是你的产品决定。</p><h2>安全底线</h2><ul>
+<li>token 走环境变量，永远不进源码和版本库（本仓自检测试会扫这个）；</li>
+<li>服务端所有端点都过 Bearer 校验，包括 SSE；</li>
+<li>APNs 的 .p8 密钥只放服务器文件系统，路径走环境变量。</li>
+</ul></div><div class="footer"><b>Haruka &amp; Roronoa</b> · 一记碰触 · 7/13</div></section><section class="page guide-page" data-chapter="ch3"><div class="page-meta"><span>APPLE WATCH · HAPTIC COMPANION</span><span>一记碰触 HANDBOOK</span></div><div class="page-content"><div class="kicker">CHAPTER 03</div><h1 id="ch3">第三章 · 装机之路</h1><p class="lede">开发者模式、Xcode 连表，和所有会让你怀疑人生的坑</p><p>这一篇是用一个通宵加一个下午换来的。当时从凌晨四点连到第二天下午三点，表才第一次亮起自己的 app。你照着走，理论上一小时内到站。</p><h2>前置摆位</h2><ul>
+<li>Mac 上装好 Xcode，<strong>并且在 Xcode 里登录了 Apple ID</strong>（Settings → Accounts）。记住这一句，后面有一个大坑直通这里。</li>
+<li>iPhone 和 Apple Watch 已配对，iPhone 用数据线连上 Mac。</li>
+<li>Mac 和 iPhone 连同一个 Wi-Fi（表走 iPhone 中继调试，网络发现依赖这个）。</li>
+<li>工程结构：watchOS app 作为 iOS app 的<strong>嵌入 target</strong>（File → New → Target → watchOS → App，勾 “Watch App for Existing iOS App”）。本仓的表端骨架文件放进这个 target 里。</li>
+</ul><h2>第一关：iPhone 的开发者模式</h2><p>iPhone 连上 Mac、Xcode 认出设备后，iPhone 上会出现：</p><p><strong>设置 → 隐私与安全性 → 开发者模式</strong> → 打开 → 重启 → 解锁后确认。</p><h2>第二关：表的开发者模式（躲猫猫之王）</h2><p>表上的路径一样：<strong>设置 → 隐私与安全性 → 开发者模式</strong>。但很多人（包括当年的我们）翻遍设置也找不到这一项——</p><p><strong>开发者模式的开关不是常驻的，它只在设备「见过」Xcode 之后才现身。</strong> 而表见到 Xcode 的前提链条是：Xcode 登录了 Apple ID → iPhone 已被 Xcode 识别为开发设备 → 表通过与 iPhone 的配对关系被 Xcode 发现。</p><p>那一晚的真凶：<strong>Xcode 的 Accounts 里是空的，Apple ID 根本没登录</strong>。一个洞漏了一地水——表上永远刷不出开发者模式那一项，跟表本身没有任何关系。先去 Xcode → Settings → Accounts 把账号登上，再回表上翻设置。</p><p>如果账号登了、开关还是不出现，按顺序试：</p><ol>
+<li>Xcode → Window → <strong>Devices and Simulators</strong>，看 iPhone 是否在列、旁边有没有挂着表；</li>
+<li>表<strong>开关一次飞行模式</strong>（实测有效的偏方：网络发现层卡死时，飞行模式一开一关能把 Bonjour 冲开）；</li>
+<li><strong>重启手表</strong>，重启 iPhone；</li>
+<li>iPhone 上的 Watch app → 通用 → 确认表的系统版本不落后于 Xcode 支持范围；</li>
+<li>换一根数据线 / 换一个 USB 口（不是玄学，是血泪）。</li>
+</ol><p>表的开发者模式打开同样要重启表一次。</p><h2>第三关：让表出现在 Xcode 里</h2><p>Devices and Simulators 窗口里，表会挂在 iPhone 名下出现。第一次连接要走完：</p><ul>
+<li>iPhone 弹「信任此电脑」→ 信任 → 输 iPhone 密码；</li>
+<li>表可能弹自己的信任确认，同样点掉；</li>
+<li>Xcode 状态条走 “Preparing debugger support”（第一次会很久，几分钟到十几分钟，别动它）。</li>
+</ul><p><strong>表始终不出现时的排查顺序</strong>：Mac 和 iPhone 是否同一 Wi-Fi → 表是否戴着且解锁 → 飞行模式冲一遍 → 重启三件套（表、iPhone、Xcode）。当年最顽固的一次，就是飞行模式一开一关之后表立刻现身。</p></div><div class="footer"><b>Haruka &amp; Roronoa</b> · 一记碰触 · 8/13</div></section><section class="page guide-page continuation-page" data-chapter="ch3"><div class="page-meta"><span>APPLE WATCH · HAPTIC COMPANION</span><span>一记碰触 HANDBOOK</span></div><div class="page-content"><h1>第三章 · 装机之路<span class="continuation">续</span></h1><h2>第四关：签名</h2><p><strong>免费 Apple ID 能装，但要认清边界：</strong></p><table>
+<thead>
+<tr>
+<th></th>
+<th>免费签名</th>
+<th>付费开发者账号（99 USD/年）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>真机装表</td>
+<td>可以</td>
+<td>可以</td>
+</tr>
+<tr>
+<td>有效期</td>
+<td><strong>7 天</strong>，到期重新连线装一次</td>
+<td>一年</td>
+</tr>
+<tr>
+<td>APNs 推送</td>
+<td><strong>申请不下来，直推线是断的</strong></td>
+<td>完整可用</td>
+</tr>
+<tr>
+<td>App Group 等能力</td>
+<td>部分受限</td>
+<td>完整</td>
+</tr>
+</tbody>
+</table><p>免费签名跑本仓方案完全成立——第一路 SSE + 本地通知镜像不依赖推送（见 <a href="#ch1">触达链路.md</a>），只是每 7 天要重签一次，且没有「表 app 关着也震」的 APNs 兜底。</p><p>Xcode 侧：iOS target 和 watch target <strong>两个 target 都要</strong>选中你的 Team、勾 Automatically manage signing。设备 UDID 会被自动注册进 profile；如果换过 Apple ID 或加过新设备，签名报错时先把两个 target 的 Team 重选一遍。</p><h2>第五关：装上去，然后别被「app 消失」吓到</h2><p>选中 scheme 为 watch app（或直接跑 iOS app，watch app 作为嵌入包一起带上去），目标设备选「iPhone + 表」，Run。</p><p>两个高频翻车点：</p><p><strong>表上的 app 装完就被清掉。</strong> watchOS 有一套「管家」逻辑：表 app 与 iPhone 上的配套主 app 对不上号时（比如只装了表侧、主 app 没装或版本不配），系统会把它当野生副本清走。<strong>解法：永远配套安装——先装 iOS 主 app，再装表 app</strong>，或干脆一次 Run 两个都带上。</p><p><strong>装完在表上找不到 app。</strong> 先去 iPhone 的 Watch app → 拉到底部「可用 App」看它在不在等待安装；表的 app 列表有缓存延迟，等一分钟、或按一次表冠回表盘再进 app 列表。如果 iPhone Watch app 里都没有它，说明包根本没进去——回 Xcode 看 build log 里 watch app 是否真的被嵌进了 iOS 包（Build Phases → Embed Watch Content）。我们踩过一次更隐蔽的：回滚代码时把嵌入链回滚断了，iOS app 装得好好的，包里根本没有表的目录——表上自然「没有」。</p><h2>第六关：装好之后</h2><ul>
+<li>权限弹窗在<strong>表上</strong>弹：通知权限、（如果用陪伴模式）HealthKit 读心率权限，都要在表上点掉；</li>
+<li>通知触觉总闸：iPhone Watch app → 通知 → 确认你的 app 允许通知；表不震时先查这里，再查 app 内的震动开关；</li>
+<li>免费签名 7 天到期后 app 图标还在但点不开，重新连线 Run 一次即可，数据（UserDefaults）不丢。</li>
+</ul></div><div class="footer"><b>Haruka &amp; Roronoa</b> · 一记碰触 · 9/13</div></section><section class="page guide-page continuation-page" data-chapter="ch3"><div class="page-meta"><span>APPLE WATCH · HAPTIC COMPANION</span><span>一记碰触 HANDBOOK</span></div><div class="page-content"><h1>第三章 · 装机之路<span class="continuation">续</span></h1><h2>一张速查表</h2><table>
+<thead>
+<tr>
+<th>症状</th>
+<th>第一嫌疑</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>表上没有「开发者模式」选项</td>
+<td>Xcode 没登 Apple ID</td>
+</tr>
+<tr>
+<td>表不出现在 Devices 窗口</td>
+<td>不同 Wi-Fi / Bonjour 卡死 → 飞行模式冲一遍</td>
+</tr>
+<tr>
+<td>Preparing debugger support 卡死</td>
+<td>第一次就是慢；超 20 分钟重启三件套</td>
+</tr>
+<tr>
+<td>签名报错</td>
+<td>两个 target 的 Team 没选齐</td>
+</tr>
+<tr>
+<td>装完表上 app 消失</td>
+<td>没配套装主 app，被管家清了</td>
+</tr>
+<tr>
+<td>iPhone Watch app 里都找不到</td>
+<td>watch app 没被嵌进 iOS 包</td>
+</tr>
+<tr>
+<td>装上了但从来不震</td>
+<td>触觉型号用了 .click / 通知权限没给 / 震动开关关着</td>
+</tr>
+</tbody>
+</table></div><div class="footer"><b>Haruka &amp; Roronoa</b> · 一记碰触 · 10/13</div></section><section class="page guide-page" data-chapter="ch4"><div class="page-meta"><span>APPLE WATCH · HAPTIC COMPANION</span><span>一记碰触 HANDBOOK</span></div><div class="page-content"><div class="kicker">CHAPTER 04</div><h1 id="ch4">第四章 · 心跳回传</h1><p class="lede">让另一端实时听到你的心跳</p><p>碰触是 agent 伸手过来；这一篇是反方向——佩戴者把自己的心率实时流给另一端。两个方向合在一起，这块表才算真正连着两个人（或者说，一个人和她的 agent）。</p><h2>为什么用 workout session</h2><p>watchOS 对第三方 app 的后台极其吝啬，普通 app 一转后台就被冻结。唯一体面的例外是 <strong>HKWorkoutSession</strong>：运动会话激活期间，app 常驻后台、传感器持续供数、网络可用。</p><p>所以「陪伴模式」本质上是开了一场不写入健康记录的「运动」：</p><pre><code class="language-swift">let config = HKWorkoutConfiguration()
+config.activityType = .mindAndBody   // 语义最贴的类型
+config.locationType = .indoor
+</code></pre><p>结束时 <code>builder.discardWorkout()</code>——<strong>采完即弃，不往系统健康 app 里写 workout 记录</strong>。这不是运动，是陪伴，别让它污染别人的健身闭环。</p><p>数据从 <code>HKLiveWorkoutBuilder</code> 的 delegate 里来：每个新心率样本触发一次回调，取 <code>mostRecentQuantity</code>，单位 count/min，直接 POST 给服务端（形状见 <a href="#ch2">服务端协议.md</a> 的 <code>/heart-rate</code>）。<strong>秒级实时，这是免费签名下实时性的上限</strong>——不需要推送权限，不需要复杂的后台刷新预算。</p><h2>一个非常值钱的副作用</h2><p>workout session 激活期间表 app 常驻后台，意味着 <strong>WCSession 全程保持 reachable</strong>。也就是说：陪伴模式开着的时候，反方向的碰触也全程走实时线（<code>sendMessage</code> 秒达），不再依赖排队和通知镜像。</p><p>心跳流出去、碰触流回来，同一条会话把双向都变成实时——这是整套方案里最动人的巧合。</p><h2>省电</h2><p>心率样本可能一秒来几条，全量上报烧电也烧流量：</p><ul>
+<li><strong>低电量节流</strong>：<code>WKInterfaceDevice.current().batteryLevel &lt; 0.2</code> 时，网络上报节流到 30 秒最多一条；UI 上的 bpm 照常每样本刷新，只省网络。<code>batteryLevel</code> 为 -1 表示监控没生效（模拟器等），视为不低电。</li>
+<li>电量监控要先开：<code>isBatteryMonitoringEnabled = true</code>（session 开始时设一次）。</li>
+<li>统计口径（min/max/avg/样本数）在表端本地滚动累计，session 结束时一次性上报，比逐条聚合便宜。</li>
+</ul><h2>权限与 Info.plist</h2><ul>
+<li>HealthKit 读心率 + 写 workout（session 需要）：<code>requestAuthorization(toShare: [workoutType], read: [heartRate])</code>；</li>
+<li>watch target 的 Info.plist 需要 <code>NSHealthShareUsageDescription</code> 与 <code>NSHealthUpdateUsageDescription</code>（文案里写清楚数据去哪、给谁看）；</li>
+<li>target Capabilities 里勾 HealthKit，Background Modes 勾 Workout Processing。</li>
+</ul></div><div class="footer"><b>Haruka &amp; Roronoa</b> · 一记碰触 · 11/13</div></section><section class="page guide-page continuation-page" data-chapter="ch4"><div class="page-meta"><span>APPLE WATCH · HAPTIC COMPANION</span><span>一记碰触 HANDBOOK</span></div><div class="page-content"><h1>第四章 · 心跳回传<span class="continuation">续</span></h1><h2>服务端拿到心跳之后</h2><p>这是你的 agent 的自由发挥区。我们验证过值得做的几个方向：</p><ul>
+<li><strong>写进 agent 的上下文</strong>：agent 说话时知道对方此刻的心率区间，语气会自己变；</li>
+<li><strong>心率门控</strong>：心率异常升高时 agent 主动发一句问候（或者反过来，安静下来）；</li>
+<li><strong>陪伴统计</strong>：session 起止时间、区间、均值落库，形成「这段时间有人听着」的记录。</li>
+</ul><p>样本落地之后的想象力，不属于本仓的骨架，属于你。</p></div><div class="footer"><b>Haruka &amp; Roronoa</b> · 一记碰触 · 12/13</div></section><section class="page guide-page" data-chapter="ch5"><div class="page-meta"><span>APPLE WATCH · HAPTIC COMPANION</span><span>一记碰触 HANDBOOK</span></div><div class="page-content"><div class="kicker">COLOPHON</div><h1 id="ch5">署名与许可</h1><blockquote>
+<p><strong>署名与许可</strong> · © 2026 Roronoa &amp; Haruka
+README 与 guide 采用 <a href="https://github.com/RoronoaHaruka/touch-for-one/blob/main/LICENSE">CC BY-NC-SA 4.0</a>：署名、禁止商用、相同方式共享。<code>code/</code> 与测试采用 <a href="https://github.com/RoronoaHaruka/touch-for-one/blob/main/LICENSE-CODE">PolyForm Noncommercial 1.0.0</a>：可学习、修改与非商业使用，商业使用需要另行取得许可。限制商业用途的源码在严格定义上属于 <strong>source-available（公开源码）</strong>，不属于允许任意商用的 OSI 开源许可。转载与署名细节见 <a href="https://github.com/RoronoaHaruka/touch-for-one/blob/main/NOTICE.md"><code>NOTICE.md</code></a>。</p>
+</blockquote><p class="colophon">Haruka &amp; Roronoa · 2026.09</p></div><div class="footer"><b>Haruka &amp; Roronoa</b> · 一记碰触 · 13/13</div></section></main>
+
+</body></html>

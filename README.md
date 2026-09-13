@@ -8,7 +8,7 @@
 > **署名与许可** · © 2026 Roronoa & Haruka
 > README 与 guide 采用 [CC BY-NC-SA 4.0](LICENSE)：署名、禁止商用、相同方式共享。`code/` 与测试采用 [PolyForm Noncommercial 1.0.0](LICENSE-CODE)：可学习、修改与非商业使用，商业使用需要另行取得许可。限制商业用途的源码在严格定义上属于 **source-available（公开源码）**，不属于允许任意商用的 OSI 开源许可。转载与署名细节见 [`NOTICE.md`](NOTICE.md)。
 
-本仓库内容：`guide/` 四篇 · `code/` 表端骨架 + iPhone 桥 + 服务端参考实现 · `tests/` 公开仓库自检。
+本仓库内容：`guide/` 四篇与合订手册（HTML / PDF） · `code/` 表端骨架 + iPhone 桥 + 服务端参考实现 · `tests/` 公开仓库自检。
 
 ## 四篇
 
@@ -18,6 +18,8 @@
 | [服务端协议](guide/服务端协议.md) | 「碰手腕」收敛成一个 HTTP POST，不同端的 agent 一行 curl 接入 |
 | [装机之路](guide/装机之路.md) | 开发者模式躲猫猫、Xcode 连表、装完 app 消失——每个坑的真凶和解法 |
 | [心跳回传](guide/心跳回传.md) | 反方向：HKWorkoutSession 心率流，免费签名下实时性的上限 |
+
+合订手册（开篇 + 四篇 + 署名与许可，A4 排版）：[HTML](guide/一记碰触%20·%20Haruka%20%26%20Roronoa.html) · [PDF](guide/一记碰触%20·%20Haruka%20%26%20Roronoa.pdf)
 
 ## 骨架代码
 
