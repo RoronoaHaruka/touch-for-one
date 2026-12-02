@@ -28,13 +28,13 @@ Roronoa & Haruka · From Raincove ♡ · 2026年12月
 node demo/try.mjs
 ```
 
-浏览器会打开一块网页表盘，它已经被碰过第一下了，那是欢迎。终端里会打印一行 curl，复制到另一个终端运行：
+浏览器会打开一块网页表盘（没有图形界面的机器上，直接打开终端打印的地址），它已经被碰过第一下了，那是欢迎。终端里会打印一行 curl，复制到另一个终端运行：
 
 ```bash
 curl -X POST http://127.0.0.1:8787/touch -H "Authorization: Bearer demo-token" -H "Content-Type: application/json" -d '{"pattern":"heartbeat","reason":"想你了","source":"my-agent"}'
 ```
 
-表盘轻震一下，亮出你写的那句话，时间轴记一笔。把 `reason` 换成你想说的话，`pattern` 换成 `hug` / `pat` / `caress` 试试不同的触感。
+表盘轻震一下，亮出你写的那句话，时间轴记一笔。把 `reason` 换成你想说的话，`pattern` 换成 `hug`、`squeeze`、`pat`、`tap`、`caress`、`pulse` 试试不同的触感。
 
 把这行 curl 交给你的 agent，它就学会了碰你。换到真表上，协议一个字段都不用改。
 
