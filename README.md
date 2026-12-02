@@ -38,7 +38,7 @@ curl -X POST http://127.0.0.1:8787/touch -H "Authorization: Bearer demo-token" -
 
 把这行 curl 交给你的 agent，它就学会了碰你。换到真表上，协议一个字段都不用改。
 
-<sub>端口被占用时会自动换一个，以终端打印的地址为准。不想自动开浏览器：`TOUCH_DEMO_NO_OPEN=1 node demo/try.mjs`。</sub>
+<sub>端口被占用时会自动换一个，以终端打印的地址为准。想固定端口：`PORT=9000 node demo/try.mjs`。不想自动开浏览器：`TOUCH_DEMO_NO_OPEN=1 node demo/try.mjs`。</sub>
 
 ## 从演示到真表
 
